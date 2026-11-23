@@ -417,5 +417,16 @@ AI Generated</description>
       <itunes:duration>468</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — November 23, 2026</title>
+      <description>Weekend roundup: Anthropic gives back half its IPO pop in a $4 trillion AI rout, Apollo and Goldman price $44B of SpaceX chip debt, AI agents exploit a medical imaging zero-day in 11 minutes, OpenAI's 3.5-hour outage, OpenRouter drops three providers over prompt theft, and a claimed Claude-assisted Riemann proof.
+
+AI Generated</description>
+      <pubDate>Mon, 23 Nov 2026 13:29:30 +0000</pubDate>
+      <guid isPermaLink="false">ep-e745ffdf-8415-445f-8fef-96a5145e6890</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-e745ffdf-8415-445f-8fef-96a5145e6890.mp3" length="3948517" type="audio/mpeg"/>
+      <itunes:duration>493</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
