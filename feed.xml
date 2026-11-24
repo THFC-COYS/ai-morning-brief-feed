@@ -428,5 +428,16 @@ AI Generated</description>
       <itunes:duration>493</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — November 24, 2026</title>
+      <description>Nvidia reinstates Jensen Huang and the stock adds $900B in a day, Anthropic's Claude Ship lets agents approve code, Sierra raises $1.75B at $30B on outcome pricing, DeepMind agents cut quantum costs with Lean proofs, OpenAI and Cisco ship Shirudo, GPT-6.2 Sol hits ChatGPT, and Google Search gets personal.
+
+AI Generated</description>
+      <pubDate>Tue, 24 Nov 2026 13:26:18 +0000</pubDate>
+      <guid isPermaLink="false">ep-164856f9-46f5-47f1-92bd-124394e3372f</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-164856f9-46f5-47f1-92bd-124394e3372f.mp3" length="3270757" type="audio/mpeg"/>
+      <itunes:duration>408</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
