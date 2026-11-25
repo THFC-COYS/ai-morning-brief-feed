@@ -439,5 +439,16 @@ AI Generated</description>
       <itunes:duration>408</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — November 25, 2026</title>
+      <description>OpenAI's GPT-6 designs lab-validated proteins, Anthropic's Siren tests sandbox escapes and Skills over MCP ships, Cognition's SWE-2.1 doubles its score, PrismML squeezes a 27B agent into 5.9GB, Google gates Workspace agents, and the UK's EDITH trial scales AI breast screening.
+
+AI Generated</description>
+      <pubDate>Wed, 25 Nov 2026 13:26:42 +0000</pubDate>
+      <guid isPermaLink="false">ep-585f5357-c1ff-4e8a-9b60-211702cb88e3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-585f5357-c1ff-4e8a-9b60-211702cb88e3.mp3" length="3373758" type="audio/mpeg"/>
+      <itunes:duration>419</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
