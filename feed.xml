@@ -450,5 +450,16 @@ AI Generated</description>
       <itunes:duration>419</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — November 26, 2026</title>
+      <description>Anthropic slips below its IPO price, Microsoft's Code Red outage, Gemini 4 Neon tops LiveBench, Muse goes shopping at Walmart, Tidal bans fully AI-generated music, AidenAI raises 32 million dollars, and exploits now arrive in under a day.
+
+AI Generated</description>
+      <pubDate>Thu, 26 Nov 2026 13:28:20 +0000</pubDate>
+      <guid isPermaLink="false">ep-e61ce1ae-2403-4e8c-a936-ae7a10720e98</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-e61ce1ae-2403-4e8c-a936-ae7a10720e98.mp3" length="3238014" type="audio/mpeg"/>
+      <itunes:duration>402</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
