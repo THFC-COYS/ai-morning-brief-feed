@@ -461,5 +461,16 @@ AI Generated</description>
       <itunes:duration>402</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — November 27, 2026</title>
+      <description>Sierra raises 1.75 billion dollars at a 30 billion dollar valuation, the FCC approves SpaceX's million-satellite orbital AI plan, OpenAI tests Private Inference, Anthropic rewrites Claude's API in Rust, New York bans AI chatbot toys, 42 attorneys general fight the Character.AI chat sale, and the Bank of England warns on circular AI financing.
+
+AI Generated</description>
+      <pubDate>Fri, 27 Nov 2026 13:27:01 +0000</pubDate>
+      <guid isPermaLink="false">ep-00a0add1-072d-4d99-b35b-f5533635d926</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-00a0add1-072d-4d99-b35b-f5533635d926.mp3" length="2688510" type="audio/mpeg"/>
+      <itunes:duration>333</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
