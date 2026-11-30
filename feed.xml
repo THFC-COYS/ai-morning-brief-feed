@@ -472,5 +472,16 @@ AI Generated</description>
       <itunes:duration>333</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — November 30, 2026</title>
+      <description>Weekend roundup: GigaChat 4's 708B open model, Ant Group's open medical model, OpenAI countersues Apple, Anthropic denies Claude sabotage claims, Azure AI Gateway goes GA, SAP's GitHub incident, Embo's 110M dollar seed, Google Cogentic's six math papers, and agents that can pay.
+
+AI Generated</description>
+      <pubDate>Mon, 30 Nov 2026 13:27:48 +0000</pubDate>
+      <guid isPermaLink="false">ep-2337cfc9-9b68-4590-a2fc-0d70370db375</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-2337cfc9-9b68-4590-a2fc-0d70370db375.mp3" length="3403326" type="audio/mpeg"/>
+      <itunes:duration>423</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
