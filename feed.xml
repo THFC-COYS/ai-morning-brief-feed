@@ -483,5 +483,16 @@ AI Generated</description>
       <itunes:duration>423</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 1, 2026</title>
+      <description>Anthropic and OpenAI both call for pacing the frontier, Cursor becomes Grok Build, Datadog's Bits AI goes autonomous, StepFun ships Step 5, Nuvacore raises 200 million dollars, and Nielsen buys DoubleVerify.
+
+AI Generated</description>
+      <pubDate>Tue, 01 Dec 2026 13:28:00 +0000</pubDate>
+      <guid isPermaLink="false">ep-92bb79e1-25ba-4101-b2b9-fb2567b33db8</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-92bb79e1-25ba-4101-b2b9-fb2567b33db8.mp3" length="3160830" type="audio/mpeg"/>
+      <itunes:duration>392</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
