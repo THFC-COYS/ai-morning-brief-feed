@@ -505,5 +505,16 @@ AI Generated</description>
       <itunes:duration>459</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 7, 2026</title>
+      <description>Weekend roundup: Anthropic and OpenAI confirm crypto weaknesses, Nvidia's late filing, Qwen4 open weights, AI cracks open math problems, Anthropic joins the Nasdaq-100, and agents fail at running startups.
+
+AI Generated</description>
+      <pubDate>Mon, 07 Dec 2026 13:24:52 +0000</pubDate>
+      <guid isPermaLink="false">ep-470c0d32-7fb4-460e-bed4-ec7f60d5e696</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-470c0d32-7fb4-460e-bed4-ec7f60d5e696.mp3" length="8685822" type="audio/mpeg"/>
+      <itunes:duration>541</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
