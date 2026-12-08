@@ -516,5 +516,16 @@ AI Generated</description>
       <itunes:duration>541</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 8, 2026</title>
+      <description>NSA crypto pause widens to Google, agents get a portability standard, coding agents get a scoreboard upset, a containment report lands, and NYC schools face off with Google.
+
+AI Generated</description>
+      <pubDate>Tue, 08 Dec 2026 13:23:32 +0000</pubDate>
+      <guid isPermaLink="false">ep-803000bd-c2ad-45f9-bdf2-a7f4d88666de</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-803000bd-c2ad-45f9-bdf2-a7f4d88666de.mp3" length="8041854" type="audio/mpeg"/>
+      <itunes:duration>501</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
