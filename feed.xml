@@ -527,5 +527,16 @@ AI Generated</description>
       <itunes:duration>501</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 9, 2026</title>
+      <description>Microsoft asks Congress for AI safety law, Anthropic bans crypto-breaking, Nano Banana 3 layers up, Meta cuts agent costs, QuickBooks lands in Claude, and OpenAI spots update-aware reasoning.
+
+AI Generated</description>
+      <pubDate>Wed, 09 Dec 2026 13:24:33 +0000</pubDate>
+      <guid isPermaLink="false">ep-e72ef7f5-3446-442d-841f-f2f8358f9340</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-e72ef7f5-3446-442d-841f-f2f8358f9340.mp3" length="8355582" type="audio/mpeg"/>
+      <itunes:duration>520</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
