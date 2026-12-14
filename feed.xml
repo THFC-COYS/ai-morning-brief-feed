@@ -560,5 +560,16 @@ AI Generated</description>
       <itunes:duration>485</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 14, 2026</title>
+      <description>Nadia and Marcus round up the weekend: OpenAI's GPT-6.3 Astra and its claimed math proofs, Anthropic's pretraining delay, the decision-model wave, Google's Gemini price hike, the TRACE Act, Karman's $320M cooling raise, and Midjourney V9.
+
+AI Generated</description>
+      <pubDate>Mon, 14 Dec 2026 13:24:11 +0000</pubDate>
+      <guid isPermaLink="false">ep-52e3ffe8-86e1-47d1-a505-3d85fddd967e</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-52e3ffe8-86e1-47d1-a505-3d85fddd967e.mp3" length="9698430" type="audio/mpeg"/>
+      <itunes:duration>604</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
