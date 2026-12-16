@@ -582,5 +582,16 @@ AI Generated</description>
       <itunes:duration>448</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 16, 2026</title>
+      <description>Anthropic runs 43,000 agents at once, Google and NVIDIA duel on decision models, Sakana open-sources its coding agent, rivals jointly expose a Russian recruitment scheme, and GPT-6 Cyber adapts an exploit live.
+
+AI Generated</description>
+      <pubDate>Wed, 16 Dec 2026 13:24:48 +0000</pubDate>
+      <guid isPermaLink="false">ep-f8ca274b-0e35-4021-9809-b0811b4d0211</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-f8ca274b-0e35-4021-9809-b0811b4d0211.mp3" length="6704612" type="audio/mpeg"/>
+      <itunes:duration>417</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
