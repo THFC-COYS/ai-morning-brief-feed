@@ -593,5 +593,16 @@ AI Generated</description>
       <itunes:duration>417</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>AI Morning Brief — December 17, 2026</title>
+      <description>Google's gated Gemini Titanium finds 240+ zero-days, four states sue the AI industry, full-duplex voice arrives, Perplexity open-sources Hydra, Replit buys Cline, Meta ships Muse, and Databricks raises 4 billion dollars.
+
+AI Generated</description>
+      <pubDate>Thu, 17 Dec 2026 13:25:00 +0000</pubDate>
+      <guid isPermaLink="false">ep-b8cb837f-b8ce-4836-bd79-c689c9a63097</guid>
+      <enclosure url="https://muse.ai/podcasts/media/661200507070455/02195df9-2be8-4a4b-91e6-269545905968/ep-b8cb837f-b8ce-4836-bd79-c689c9a63097.mp3" length="5738852" type="audio/mpeg"/>
+      <itunes:duration>357</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
